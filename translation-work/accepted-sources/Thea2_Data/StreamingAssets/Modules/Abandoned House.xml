@@ -28,6 +28,15 @@
           <LogicFilter name="ppl" makePublic="true">
             <scriptCallWithTag scriptName="FwT_AllPlayersAllGroupsCharacters" parameter="" />
           </LogicFilter>
+          <LogicFilter name="hunter">
+            <scriptCallWithTag scriptName="FwT_AllPlayersAllGroupsCharacters" parameter="1" tag="TAG-HUNTER" />
+          </LogicFilter>
+          <LogicFilter name="bloodtracker">
+            <scriptCallWithTag scriptName="FwT_AllPlayersAllGroupsCharacters" parameter="" tag="SUBRACE-ORC_BLOODTRACKER" />
+          </LogicFilter>
+          <LogicProcessing name="traps" makePublic="true" list1="hunter" list2="bloodtracker">
+            <scriptCallWithTag scriptName="FLP_AorB" />
+          </LogicProcessing>
         </FilterBlock>
       </logic>
       <outputs name="Go in." ownerID="2" targetID="4" group="G1" fromX="794" fromY="-168" />
@@ -49,15 +58,6 @@
     <nodes xsi:type="NodeChallenge" ID="7" positionX="1877.0741" positionY="-828.597961" width="500" height="726" challengeType="TypeMental" versusConcept="true" versusGroup="GROUP-CON_M_0P_2M_0S" challengeScale="101" challengedList="ppl">
       <logic>
         <FilterBlock>
-          <LogicFilter name="hunter">
-            <scriptCallWithTag scriptName="FwT_AllPlayersAllGroupsCharacters" parameter="1" tag="TAG-HUNTER" />
-          </LogicFilter>
-          <LogicFilter name="bloodtracker">
-            <scriptCallWithTag scriptName="FwT_AllPlayersAllGroupsCharacters" parameter="" tag="SUBRACE-ORC_BLOODTRACKER" />
-          </LogicFilter>
-          <LogicProcessing name="traps" makePublic="true" list1="hunter" list2="bloodtracker">
-            <scriptCallWithTag scriptName="FLP_AorB" />
-          </LogicProcessing>
           <LogicResultAction list="traps">
             <scriptCallWithTag scriptName="FRA_ListSizeMoreEqualThan" parameter="1" />
           </LogicResultAction>

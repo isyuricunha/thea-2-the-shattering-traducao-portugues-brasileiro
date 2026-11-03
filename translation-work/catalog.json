@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "appid": 606230,
-  "game_version": "2.0528.0681",
-  "steam_build": "20265356",
+  "game_version": "2.1400.0687",
+  "steam_build": "26406207",
   "paths": [
     "Thea2_Data/StreamingAssets/DataBase/DATABASE_DES_LOCALIZATION.xml",
     "Thea2_Data/StreamingAssets/DataBase/DATABASE_QUEST_LOCALIZATION.xml",

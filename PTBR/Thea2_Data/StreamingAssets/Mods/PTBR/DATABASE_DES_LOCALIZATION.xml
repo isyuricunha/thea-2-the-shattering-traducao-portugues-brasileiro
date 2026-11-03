@@ -1,6 +1,6 @@
 <DATABASE_DES_LOCALIZATION-NO_HSH>
 
-    <LOC_LIBRARY-DES>
+    <LOC_LIBRARY-DES_EN Language="English">
         <!-- Tags -->
 		<Entry Key="DES_TAG_WITS" Val="Astúcia"/>
 		<Entry Key="DES_TAG_WITS_DES" Val="Determina a rapidez com que o personagem pode agir durante um desafio."/>
@@ -2340,7 +2340,7 @@
 		<Entry Key="DES_CROP_FIELD_METAL" Val="Campo de Cultivo de Metal"/>
 		<Entry Key="DES_CROP_FIELD_STONE" Val="Campo de Cultivo de Pedra"/>
 		<Entry Key="DES_CROP_FIELD_GEMS" Val="Campo de Cultivo de Gemas"/>
-		<Entry Key="DES_MINE" Val="Mina"/>
+		<Entry Key="DES_MINE" Val="Mina de Recursos"/>
 		<Entry Key="DES_MINE_DES" Val="Um buraco no chão que fornece uma pequena quantidade de materiais de criação a cada turno."/>
 		<Entry Key="DES_MINE_METAL" Val="Mina de Metal"/>
 		<Entry Key="DES_MINE_STONE" Val="Mina de Pedra"/>
@@ -4699,5 +4699,5 @@
 		<Entry Key="DES_TAG_CHONEEND2_DES" Val="Você foi chamado como o Escolhido do divino e encarregado de examinar a ameaça crescente dos Portadores da Luz. Você atendeu ao chamado e derrotou a Fera de Luz, que buscava destruir toda a escuridão e, com isso, congelar o mundo num estado de estagnação eterna.\n\nCom a fera devolvida em segurança à prisão divina dela, a fragmentação da terra deve cessar e, com o tempo, o mundo pode recuperar o equilíbrio."/>
 		<Entry Key="DES_TAG_MAIN62_DES" Val="Você foi chamado como o Escolhido do divino e encarregado de examinar a ameaça crescente dos Portadores da Luz. Você atendeu ao chamado, mas decidiu se juntar à Fera de Luz, que busca destruir toda a escuridão e, com isso, congelar o mundo num estado de estagnação eterna.\n\nCom o seu apoio, muitas vilas já caíram diante da purificação da luz, e, com o tempo, todas seguirão o mesmo caminho. Para o bem ou para o mal, você escolheu a luz e moldou o futuro da terra de acordo com a sua vontade, como era o seu direito como Escolhido."/>
 		<Entry Key="DES_TAG_END_DES" Val="Seu Escolhido e as pessoas dele estão mortas, e você já não tem influência sobre as terras dos vivos…"/>
-    </LOC_LIBRARY-DES>
+    </LOC_LIBRARY-DES_EN>
 </DATABASE_DES_LOCALIZATION-NO_HSH>

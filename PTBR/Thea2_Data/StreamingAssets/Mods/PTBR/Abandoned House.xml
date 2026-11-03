@@ -25,6 +25,15 @@
           <LogicFilter name="ppl" makePublic="true">
             <scriptCallWithTag scriptName="FwT_AllPlayersAllGroupsCharacters" parameter="" />
           </LogicFilter>
+          <LogicFilter name="hunter">
+            <scriptCallWithTag scriptName="FwT_AllPlayersAllGroupsCharacters" parameter="1" tag="TAG-HUNTER" />
+          </LogicFilter>
+          <LogicFilter name="bloodtracker">
+            <scriptCallWithTag scriptName="FwT_AllPlayersAllGroupsCharacters" parameter="" tag="SUBRACE-ORC_BLOODTRACKER" />
+          </LogicFilter>
+          <LogicProcessing name="traps" makePublic="true" list1="hunter" list2="bloodtracker">
+            <scriptCallWithTag scriptName="FLP_AorB" />
+          </LogicProcessing>
         </FilterBlock>
       </logic><outputs name="Entrar." ownerID="2" targetID="4" group="G1" fromX="794" fromY="-168" /><outputs name="Entrar." ownerID="2" targetID="29" group="G1" fromX="794" fromY="-248" /><outputs name="Sair da história." ownerID="2" targetID="3" fromX="794" fromY="-328" />Você avista uma casa abandonada. Quando chega mais perto, vê uma velha taverna robusta construída de pedra. Pelo mato crescendo sem freio, pelo quintal esquecido e pelas portas de madeira quebradas, você presume que está abandonada. </nodes>
     <nodes xsi:type="NodeAdventureEnd" ID="3" positionX="78.98768" positionY="-895.7112" width="350" height="530" linkedEventUniqueID="0" />
@@ -38,15 +47,6 @@
     <nodes xsi:type="NodeChallenge" ID="7" positionX="1877.0741" positionY="-828.597961" width="500" height="726" challengeType="TypeMental" versusConcept="true" versusGroup="GROUP-CON_M_0P_2M_0S" challengeScale="101" challengedList="ppl">
       <logic>
         <FilterBlock>
-          <LogicFilter name="hunter">
-            <scriptCallWithTag scriptName="FwT_AllPlayersAllGroupsCharacters" parameter="1" tag="TAG-HUNTER" />
-          </LogicFilter>
-          <LogicFilter name="bloodtracker">
-            <scriptCallWithTag scriptName="FwT_AllPlayersAllGroupsCharacters" parameter="" tag="SUBRACE-ORC_BLOODTRACKER" />
-          </LogicFilter>
-          <LogicProcessing name="traps" makePublic="true" list1="hunter" list2="bloodtracker">
-            <scriptCallWithTag scriptName="FLP_AorB" />
-          </LogicProcessing>
           <LogicResultAction list="traps">
             <scriptCallWithTag scriptName="FRA_ListSizeMoreEqualThan" parameter="1" />
           </LogicResultAction>

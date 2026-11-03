@@ -28,13 +28,13 @@ def doctor(project):
     for name, digest in manifest['sources'].items():
         require(hashlib.sha256(project.path('EN/' + name).read_bytes()).hexdigest() == digest, 'checksum: original changed: ' + name)
     path = 'Thea2_Data/StreamingAssets/DataBase/DATABASE_UI_LOCALIZATION.xml'
-    fixture = b'<DATABASE_UI_LOCALIZATION-NO_HSH><LOC_LIBRARY-UI><Entry Key="SMOKE" Val="Fixture {SCRIPT:id}"/></LOC_LIBRARY-UI></DATABASE_UI_LOCALIZATION-NO_HSH>'
+    fixture = b'<DATABASE_UI_LOCALIZATION-NO_HSH><LOC_LIBRARY-UI_EN Language="English"><Entry Key="SMOKE" Val="Fixture {SCRIPT:id}"/></LOC_LIBRARY-UI_EN></DATABASE_UI_LOCALIZATION-NO_HSH>'
     rows = records(path, fixture)
     require(len(rows) == 1, 'malformed-test-data: fixture parser failed')
     # Synthetic passthrough verifies actual parse/reconstruction, never translates.
     require(rebuild(path, fixture, {rows[0]['id']: rows[0]['EN']}) == fixture, 'malformed-test-data: reconstruction failed')
     output = build_outputs({path: fixture}, {rows[0]['id']: rows[0]['EN']})
-    require(len(output) == 2, 'malformed-test-data: mod reconstruction failed')
+    require(len(output) == 5, 'malformed-test-data: mod reconstruction failed')
     module = 'Thea2_Data/StreamingAssets/Modules/Smoke.xml'
     fixture = b'<MODULE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="Smoke" uniqueModuleID="1"><Adventure uniqueID="1" name="Fixture"><nodes xsi:type="NodeAdventure" ID="2"><outputs ownerID="2" targetID="3" name="Fixture&#10;choice"/>Fixture story</nodes></Adventure></MODULE>'
     rows = records(module, fixture)

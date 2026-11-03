@@ -1,6 +1,6 @@
 ﻿<DATABASE_DES_LOCALIZATION-NO_HSH>
 
-    <LOC_LIBRARY-DES>
+    <LOC_LIBRARY-DES_EN Language="English">
         <!-- Tags -->
 		<Entry Key="DES_TAG_WITS" Val="Wits"/>
 		<Entry Key="DES_TAG_WITS_DES" Val="Wits define how quickly the character can act during a challenge."/>
@@ -2340,7 +2340,7 @@
 		<Entry Key="DES_CROP_FIELD_METAL" Val="Crop Field of Metal"/>
 		<Entry Key="DES_CROP_FIELD_STONE" Val="Crop Field of Stone"/>
 		<Entry Key="DES_CROP_FIELD_GEMS" Val="Crop Field of Gems"/>
-		<Entry Key="DES_MINE" Val="Mine"/>
+		<Entry Key="DES_MINE" Val="Resource Mine"/>
 		<Entry Key="DES_MINE_DES" Val="A hole in the ground that provides a small amount of crafting materials each turn."/>
 		<Entry Key="DES_MINE_METAL" Val="Metal Mine"/>
 		<Entry Key="DES_MINE_STONE" Val="Stone Mine"/>
@@ -4699,5 +4699,5 @@
 		<Entry Key="DES_TAG_CHONEEND2_DES" Val="You were called upon as the chosen of the divine and tasked with examining the rising threat of the Lightbringers. You answered the call and defeated the Light Beast, who sought to destroy all darkness and thus freeze the world in a state of eternal stagnation.\n\nWith the beast safely returned to its divine prison, the shattering of the land should cease and in time, the world may regain its balance."/>
 		<Entry Key="DES_TAG_MAIN62_DES" Val="You were called upon as the chosen of the divine and tasked with examining the rising threat of the Lightbringers. You answered the call, but decided to join the Light Beast who seeks to destroy all darkness and thus freeze the world in a state of eternal stagnation.\n\nWith your support, many townships have already fallen to the light cleansing, and in time, all will follow suit. For better or for worse, you chose light and shaped the future of the land according to your will, as was your right as chosen."/>
 		<Entry Key="DES_TAG_END_DES" Val="Your chosen and their people are dead, you no longer hold any influence over the lands of the living…"/>
-    </LOC_LIBRARY-DES>
+    </LOC_LIBRARY-DES_EN>
 </DATABASE_DES_LOCALIZATION-NO_HSH>

@@ -88,7 +88,8 @@ distintas; consulte nas notas o alcance de qualquer teste de compatibilidade.
                    └── arquivos da tradução
    ```
 
-4. Abra o jogo, entre no menu **Mods** e ative **Thea 2 Português Brasileiro**.
+4. Abra o jogo, entre no menu **Mods** e ative **Português Brasileiro**.
+   No seletor de idiomas do jogo, mantenha **English**: o mod aplica o PT-BR sobre esse idioma.
    Desative outras traduções que substituam os mesmos textos. Reinicie o jogo.
 5. Confira os menus e abra uma aventura para verificar o carregamento dos textos.
 

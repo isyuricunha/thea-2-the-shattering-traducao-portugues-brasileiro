@@ -1,0 +1,137 @@
+{
+  "affected_batches": [
+    "batch-0005.jsonl",
+    "batch-0013.jsonl",
+    "batch-0022.jsonl",
+    "batch-0061.jsonl"
+  ],
+  "changes": [
+    {
+      "EN": "Resource Mine",
+      "batch": "batch-0005.jsonl",
+      "id": "Thea2_Data/StreamingAssets/DataBase/DATABASE_DES_LOCALIZATION.xml#DES_MINE/occurrence:0",
+      "kind": "modified",
+      "previous_EN": "Mine",
+      "previous_PTBR": "Mina",
+      "source_file": "Thea2_Data/StreamingAssets/DataBase/DATABASE_DES_LOCALIZATION.xml"
+    },
+    {
+      "EN": "Conquer at least half of the factions' settlements.",
+      "batch": "batch-0013.jsonl",
+      "id": "Thea2_Data/StreamingAssets/DataBase/DATABASE_UI_LOCALIZATION.xml#UI_DOMINATION_1A/occurrence:0",
+      "kind": "modified",
+      "previous_EN": "Conquered at least half of the factions' settlements.",
+      "previous_PTBR": "Conquistou pelo menos metade dos povoados das facções.",
+      "source_file": "Thea2_Data/StreamingAssets/DataBase/DATABASE_UI_LOCALIZATION.xml"
+    },
+    {
+      "EN": "Befriend at least 5 factions (Loyalty at 50 or higher).",
+      "batch": "batch-0013.jsonl",
+      "id": "Thea2_Data/StreamingAssets/DataBase/DATABASE_UI_LOCALIZATION.xml#UI_DOMINATION_1B/occurrence:0",
+      "kind": "modified",
+      "previous_EN": "Friendly with at least 5 factions (Loyalty at 50 or higher).",
+      "previous_PTBR": "Amistoso com pelo menos 5 facções (Lealdade a 50 ou mais).",
+      "source_file": "Thea2_Data/StreamingAssets/DataBase/DATABASE_UI_LOCALIZATION.xml"
+    },
+    {
+      "EN": "You spot an abandoned house. As you come closer, you see a sturdy old tavern built of stone. From the overgrown greenery, unused yard, and broken wooden doors, you assume it is abandoned. ",
+      "batch": "batch-0022.jsonl",
+      "id": "Thea2_Data/StreamingAssets/Modules/Abandoned House.xml#module:-1598487148/event:2/node:2/story",
+      "kind": "modified",
+      "previous_EN": "You spot an abandoned house. As you come closer, you see a sturdy old tavern built of stone. From the overgrown greenery, unused yard, and broken wooden doors, you assume it is abandoned. ",
+      "previous_PTBR": "Você avista uma casa abandonada. Quando chega mais perto, vê uma velha taverna robusta construída de pedra. Pelo mato crescendo sem freio, pelo quintal esquecido e pelas portas de madeira quebradas, você presume que está abandonada. ",
+      "source_file": "Thea2_Data/StreamingAssets/Modules/Abandoned House.xml"
+    },
+    {
+      "EN": "Go in.",
+      "batch": "batch-0022.jsonl",
+      "id": "Thea2_Data/StreamingAssets/Modules/Abandoned House.xml#module:-1598487148/event:2/node:2/out:0",
+      "kind": "modified",
+      "previous_EN": "Go in.",
+      "previous_PTBR": "Entrar.",
+      "source_file": "Thea2_Data/StreamingAssets/Modules/Abandoned House.xml"
+    },
+    {
+      "EN": "Go in.",
+      "batch": "batch-0022.jsonl",
+      "id": "Thea2_Data/StreamingAssets/Modules/Abandoned House.xml#module:-1598487148/event:2/node:2/out:1",
+      "kind": "modified",
+      "previous_EN": "Go in.",
+      "previous_PTBR": "Entrar.",
+      "source_file": "Thea2_Data/StreamingAssets/Modules/Abandoned House.xml"
+    },
+    {
+      "EN": "Leave.",
+      "batch": "batch-0022.jsonl",
+      "id": "Thea2_Data/StreamingAssets/Modules/Abandoned House.xml#module:-1598487148/event:2/node:2/out:2",
+      "kind": "modified",
+      "previous_EN": "Leave.",
+      "previous_PTBR": "Sair da história.",
+      "source_file": "Thea2_Data/StreamingAssets/Modules/Abandoned House.xml"
+    },
+    {
+      "EN": "'Yes, yes, of course it is! \n\nNow, you will have to pay me - I have debts and will not go into the grey world in shame. \n\nThen you have to show me you are good enough, chieftain is a sacred role, entrusted only to one, and one who guides their village. I am breaking this law, because your gods proved to me that they deserve it. But, you must also show me.\n\nI will accept a candidate who shows their strengths in mind, spirit or body.\nYou pay first, and I do not give money back...'\n\n[Only one character per game will be allowed this change]",
+      "batch": "batch-0061.jsonl",
+      "id": "Thea2_Data/StreamingAssets/Modules/Post Water Stuff.xml#module:-530753794/event:135/node:3/story",
+      "kind": "modified",
+      "previous_EN": "'Yes, yes, of course it is! \n\nNow, you will have to pay me - I have debts and will not go into the grey world in shame. \n\nThen you have to show me you are good enough, chieftain is a sacred role, entrusted only to one, and one who guides their village. I am braking this law, because your gods proved to me that they deserve it. But, you must also show me.\n\nI will accept a candidate who shows their strengths in mind, spirit or body.\nYou pay first, and I do not give money back...'\n\n[Only one character per game will be allowed this change]",
+      "previous_PTBR": "'Sim, sim, claro que é! \n\nAgora, você vai ter que me pagar, tenho dívidas; e não vou entrar no mundo cinzento em vergonha. \n\nEntão tem que me mostrar que é bom o bastante, chefe é papel sagrado, confiado só a um, e a um que guia a aldeia dele. Estou quebrando esta lei, porque os deuses de você me provaram que merecem. Mas você também tem que me mostrar.\n\nVou aceitar um candidato que mostre as forças dele em mente, espírito ou corpo.\nVocês pagam primeiro, e eu não devolvo o dinheiro...'\n\n[Only one character per game will be allowed this change]",
+      "source_file": "Thea2_Data/StreamingAssets/Modules/Post Water Stuff.xml"
+    },
+    {
+      "EN": "'Yes, yes, of course it is! \n\nNow, you will have to pay me - I have debts and will not go into the grey world in shame. \n\nThen you have to show me you are good enough, chieftain is a sacred role, entrusted only to one, and one who guides their village. I am breaking this law, because your gods proved to me that they deserve it. But, you must also show me.\n\nI will accept a candidate who shows their strengths in mind, spirit or body.\nYou pay first, and I do not give money back...'\n\n[Only one character per game will be allowed this change]",
+      "batch": "batch-0061.jsonl",
+      "id": "Thea2_Data/StreamingAssets/Modules/Post Water Stuff.xml#module:-530753794/event:141/node:3/story",
+      "kind": "modified",
+      "previous_EN": "'Yes, yes, of course it is! \n\nNow, you will have to pay me - I have debts and will not go into the grey world in shame. \n\nThen you have to show me you are good enough, chieftain is a sacred role, entrusted only to one, and one who guides their village. I am braking this law, because your gods proved to me that they deserve it. But, you must also show me.\n\nI will accept a candidate who shows their strengths in mind, spirit or body.\nYou pay first, and I do not give money back...'\n\n[Only one character per game will be allowed this change]",
+      "previous_PTBR": "'Sim, sim, claro que é! \n\nAgora, você vai ter que me pagar, tenho dívidas; e não vou entrar no mundo cinzento em vergonha. \n\nEntão tem que me mostrar que é bom o bastante, chefe é papel sagrado, confiado só a um, e a um que guia a aldeia dele. Estou quebrando esta lei, porque os deuses de você me provaram que merecem. Mas você também tem que me mostrar.\n\nVou aceitar um candidato que mostre as forças dele em mente, espírito ou corpo.\nVocês pagam primeiro, e eu não devolvo o dinheiro...'\n\n[Only one character per game will be allowed this change]",
+      "source_file": "Thea2_Data/StreamingAssets/Modules/Post Water Stuff.xml"
+    }
+  ],
+  "counts": {
+    "added": 0,
+    "modified": 9,
+    "moved": 0,
+    "preserved_translations": 45316,
+    "removed": 0,
+    "unchanged": 45316
+  },
+  "existing_pending": 0,
+  "generation": "167e9d05b7fc7767a004fc42eb99030af8bc708cce4417ba60445e2b4e7d348e",
+  "next_action": "Translator: read briefing, review diff, translate pending entries.",
+  "pending": 9,
+  "previous_generation": "7fcb81e8963755c0dbbb1828b3298e9305b6c6ec8123df1eb13406d7c412fa32",
+  "previous_version": "2.0528.0681",
+  "recovery": "translation-work/.state/transactions (local); accepted-sources and history are versioned",
+  "source_changes": {
+    "Thea2_Data/StreamingAssets/DataBase/DATABASE_DES_LOCALIZATION.xml": {
+      "after": "064a1e5b6e95dad9643591f00d54c5ae1c3c825ba3214c53b59bedd7258bf212",
+      "before": "8abfeaa153c1fb7c68fb48aaf91c5377258a9c8738b8b8ca27228703f6ad5fcf"
+    },
+    "Thea2_Data/StreamingAssets/DataBase/DATABASE_DES_NAMES.xml": {
+      "after": "3bc5246d723376a86275274ee7678bf6c0bf5523834f9a0289bab90f9abc47d9",
+      "before": "ef24f80badeb1752aa5950101ed9e6515b7e5513d61aa358e3489b1fbb6fb4be"
+    },
+    "Thea2_Data/StreamingAssets/DataBase/DATABASE_QUEST_LOCALIZATION.xml": {
+      "after": "5538c2aaa18bb9cb597308e83cf7cf962bd1dfaca261ba1ff9241ba9a48ba03c",
+      "before": "99dee3c6c120b8f56b58b7c10a3a7dfbc9938e8aa096c30400da39f43c818b7c"
+    },
+    "Thea2_Data/StreamingAssets/DataBase/DATABASE_UI_LOCALIZATION.xml": {
+      "after": "8d921a347b5a84f52dcd042c3fed282ff648c579c13aa4a3b22e51d02bbada97",
+      "before": "708f6ae0a1ab5291c631a44941eaae506a3c5ac6287beb99f24b5de95e57f252"
+    },
+    "Thea2_Data/StreamingAssets/Modules/Abandoned House.xml": {
+      "after": "ae803431564a9d72b5a973e0e1af526dfd1fee752599c66727127e4c2c850e79",
+      "before": "bad3892b48b25965a603e14a0a6384537016dcc88478ae893635bde6497751df"
+    },
+    "Thea2_Data/StreamingAssets/Modules/Post Water Stuff.xml": {
+      "after": "9ccffa0f131add34583cb2a0727a9ca05ed28a7a68e772cd901b9ae2d4e0b808",
+      "before": "e21b423be24b75da6ca85e49eb11473374c85bd69b23ad1626218692e65c2bd4"
+    }
+  },
+  "source_version": "2.1400.0687",
+  "status": "accepted",
+  "warnings": [
+    "Original duplicate keys retain occurrence identity; multiline choices use native STORY_MODULE XML overrides."
+  ]
+}

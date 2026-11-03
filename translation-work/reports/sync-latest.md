@@ -1,12 +1,12 @@
 # Sincronização aceita
 
-Geração: `7fcb81e8963755c0dbbb1828b3298e9305b6c6ec8123df1eb13406d7c412fa32`
+Geração: `167e9d05b7fc7767a004fc42eb99030af8bc708cce4417ba60445e2b4e7d348e`
 
-- added: 45325
-- modified: 0
+- added: 0
+- modified: 9
 - removed: 0
 - moved: 0
-- unchanged: 0
-- preserved_translations: 0
+- unchanged: 45316
+- preserved_translations: 45316
 
 Detalhes e IDs: sync-latest.json. A pessoa responsável pela tradução deve revisar os registros pendentes.

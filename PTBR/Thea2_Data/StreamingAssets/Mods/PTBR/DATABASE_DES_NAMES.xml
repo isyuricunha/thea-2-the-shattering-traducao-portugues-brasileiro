@@ -5,7 +5,7 @@
 
 <CHARACTER_NAMES>
 	
-	<NAME_COLLECTION-HUMANS>
+	<NAME_COLLECTION-HUMANS Language="Any">
 		<Race Value="RACE-HUMAN"/>
 		<CharacterMale Value="Adamir"/>
 		<CharacterMale Value="Aleczko"/>

@@ -1,5 +1,5 @@
 ﻿<DATABASE_UI_LOCALIZATION-NO_HSH>
-	<LOC_LIBRARY-UI> 
+	<LOC_LIBRARY-UI_EN Language="English"> 
 		<Entry Key="QUOTE_MARKS_EXAMPLE" Val="&quot;Example&quot;"/>
 		<Entry Key="UI_GREET_PLAYER" Val="Greetings, {SCRIPT:UIS_GetCurentPlayerName}!"/>
 		<Entry Key="UI_YOU_ARE_ABOUT_TO_DELETE_PROFILE" Val="You are about to delete player profile: {SCRIPT:UIS_GetProfileToDelete}!"/>
@@ -831,8 +831,8 @@
 		<Entry Key="UI_LUCK_SORT" Val="Sort by Luck"/>
 		<Entry Key="UI_DOMINATION_VICTORY" Val="Domination Victory"/>
 		<Entry Key="UI_DOMINATION_VICTORY_DES" Val="To achieve Domination Victory, you must meet one requirement in each of these three categories:"/>
-		<Entry Key="UI_DOMINATION_1A" Val="Conquered at least half of the factions' settlements."/>
-		<Entry Key="UI_DOMINATION_1B" Val="Friendly with at least 5 factions (Loyalty at 50 or higher)."/>
+		<Entry Key="UI_DOMINATION_1A" Val="Conquer at least half of the factions' settlements."/>
+		<Entry Key="UI_DOMINATION_1B" Val="Befriend at least 5 factions (Loyalty at 50 or higher)."/>
 		<Entry Key="UI_DOMINATION_2A" Val="Have at least 20 followers."/>
 		<Entry Key="UI_DOMINATION_2B" Val="Have at least 7 different races among your followers."/>
 		<Entry Key="UI_DOMINATION_3A" Val="Have at least 6 buildings with skill level 4."/>
@@ -945,5 +945,5 @@
 		<Entry Key="UI_BURIAL_GROUNDS" Val="Memorial Grounds"/>		
 		
 		
-  </LOC_LIBRARY-UI>
+  </LOC_LIBRARY-UI_EN>
 </DATABASE_UI_LOCALIZATION-NO_HSH>

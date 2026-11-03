@@ -1,8 +1,8 @@
 <DATABASE_QUEST_LOCALIZATION-NO_HSH>
-    <LOC_LIBRARY-QUEST>
+    <LOC_LIBRARY-QUEST_EN Language="English">
 	
-<Entry Key="QUEST_RATS_NEST" Val="Ninho de Ratos"/>   <!-- Quest name example -->
- 		<Entry Key="QUEST_RATS_NEST_DES" Val="Sua Vovó pediu que você limpasse o porão dela de alguns roedores incômodos."/>   <!-- Quest description example -->
+	  <Entry Key="QUEST_RATS_NEST" Val="Ninho de Ratos"/>   <!-- Quest name example -->
+ 	  <Entry Key="QUEST_RATS_NEST_DES" Val="Sua Vovó pediu que você limpasse o porão dela de alguns roedores incômodos."/>   <!-- Quest description example -->
       <Entry Key="QUEST_RATS_NEST" Val="Ninho de Ratos"/>
       <!-- Quest name example -->
       <Entry Key="QUEST_RATS_NEST_DES" Val="Sua Vovó pediu que você limpasse o porão dela de alguns roedores incômodos."/>
@@ -822,6 +822,6 @@
       <Entry Key="QUEST_CHAOSNODE_DES3" Val="Este lugar estranho é estrangeiro, ele alude a uma força chamada Caos, mas parece sintonizado com a Agitação. Você foi embora por ora."/>
 
 
-    </LOC_LIBRARY-QUEST>
+    </LOC_LIBRARY-QUEST_EN>
   </DATABASE_QUEST_LOCALIZATION-NO_HSH>
   

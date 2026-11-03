@@ -245,6 +245,10 @@ def build_outputs(sources, translations):
         name = Path(path).name
         require(MOD + name not in result, 'Output path collision')
         result[MOD + name] = rebuild(path, data, translations)
+        if not module and name.endswith('LOCALIZATION.xml'):
+            libraries = list(ET.fromstring(result[MOD + name]))
+            require(libraries and all(lib.get('Language') == 'English' and lib.tag.endswith('_EN') for lib in libraries),
+                    'Localization requires the current English library identifiers and Language="English"')
         tag = 'STORY_MODULE' if module else 'DB'
         info.append(f'<{tag}>{html.escape(name)}</{tag}>')
     info.append('<SCRIPT>PTBRFontFallback.cs</SCRIPT>')

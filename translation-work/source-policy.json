@@ -1,8 +1,9 @@
 {
-  "provenance": "Steam app 606230 build 20265356; original English XML inspected; no Workshop resources imported.",
+  "provenance": "Steam app 606230 build 26406207; original English XML inspected against the previous base; no Workshop resources imported.",
   "rejected": [],
   "schema": 1,
   "trusted": [
-    "7fcb81e8963755c0dbbb1828b3298e9305b6c6ec8123df1eb13406d7c412fa32"
+    "7fcb81e8963755c0dbbb1828b3298e9305b6c6ec8123df1eb13406d7c412fa32",
+    "167e9d05b7fc7767a004fc42eb99030af8bc708cce4417ba60445e2b4e7d348e"
   ]
 }

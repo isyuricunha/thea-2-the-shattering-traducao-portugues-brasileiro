@@ -1,5 +1,5 @@
 <DATABASE_UI_LOCALIZATION-NO_HSH>
-	<LOC_LIBRARY-UI> 
+	<LOC_LIBRARY-UI_EN Language="English"> 
 		<Entry Key="QUOTE_MARKS_EXAMPLE" Val="&quot;Exemplo&quot;"/>
 		<Entry Key="UI_GREET_PLAYER" Val="Saudações, {SCRIPT:PTBR_GetCurrentPlayerName}!"/>
 		<Entry Key="UI_YOU_ARE_ABOUT_TO_DELETE_PROFILE" Val="Você está prestes a excluir o perfil de jogador: {SCRIPT:UIS_GetProfileToDelete}!"/>
@@ -831,8 +831,8 @@
 		<Entry Key="UI_LUCK_SORT" Val="Ordenar por Sorte"/>
 		<Entry Key="UI_DOMINATION_VICTORY" Val="Vitória por Dominação"/>
 		<Entry Key="UI_DOMINATION_VICTORY_DES" Val="Para alcançar a Vitória por Dominação, você precisa atender a um requisito em cada uma destas três categorias:"/>
-		<Entry Key="UI_DOMINATION_1A" Val="Conquistou pelo menos metade dos povoados das facções."/>
-		<Entry Key="UI_DOMINATION_1B" Val="Amistoso com pelo menos 5 facções (Lealdade a 50 ou mais)."/>
+		<Entry Key="UI_DOMINATION_1A" Val="Conquiste pelo menos metade dos povoados das facções."/>
+		<Entry Key="UI_DOMINATION_1B" Val="Faça amizade com pelo menos 5 facções (Lealdade de 50 ou mais)."/>
 		<Entry Key="UI_DOMINATION_2A" Val="Tem pelo menos 20 seguidores."/>
 		<Entry Key="UI_DOMINATION_2B" Val="Tem pelo menos 7 raças diferentes entre os seguidores."/>
 		<Entry Key="UI_DOMINATION_3A" Val="Tem pelo menos 6 construções com nível de habilidade 4."/>
@@ -945,5 +945,5 @@
 		<Entry Key="UI_BURIAL_GROUNDS" Val="Memorial"/>		
 		
 		
-  </LOC_LIBRARY-UI>
+  </LOC_LIBRARY-UI_EN>
 </DATABASE_UI_LOCALIZATION-NO_HSH>

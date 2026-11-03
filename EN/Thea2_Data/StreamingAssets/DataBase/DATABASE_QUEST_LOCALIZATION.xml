@@ -1,8 +1,8 @@
 ﻿<DATABASE_QUEST_LOCALIZATION-NO_HSH>
-    <LOC_LIBRARY-QUEST>
+    <LOC_LIBRARY-QUEST_EN Language="English">
 	
-<Entry Key="QUEST_RATS_NEST" Val="Rat's Nest"/>   <!-- Quest name example -->
- 		<Entry Key="QUEST_RATS_NEST_DES" Val="Your Grandma asked you to clear out her cellar of some pesky rodents."/>   <!-- Quest description example -->
+	  <Entry Key="QUEST_RATS_NEST" Val="Rat's Nest"/>   <!-- Quest name example -->
+ 	  <Entry Key="QUEST_RATS_NEST_DES" Val="Your Grandma asked you to clear out her cellar of some pesky rodents."/>   <!-- Quest description example -->
       <Entry Key="QUEST_RATS_NEST" Val="Rat's Nest"/>
       <!-- Quest name example -->
       <Entry Key="QUEST_RATS_NEST_DES" Val="Your Grandma asked you to clear out her cellar of some pesky rodents."/>
@@ -822,6 +822,6 @@
       <Entry Key="QUEST_CHAOSNODE_DES3" Val="This strange location is foreign, it alludes to a force called Chaos, but it seems attuned to Turmoil. You left for now."/>
 
 
-    </LOC_LIBRARY-QUEST>
+    </LOC_LIBRARY-QUEST_EN>
   </DATABASE_QUEST_LOCALIZATION-NO_HSH>
   
