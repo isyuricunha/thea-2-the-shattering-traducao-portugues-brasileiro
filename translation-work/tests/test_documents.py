@@ -24,7 +24,7 @@ class DocumentTests(unittest.TestCase):
             self.assertFalse(re.search(r'0 traduzid|em preparação|não publicado|100%|release-state', text, re.I))
         self.assertEqual(editorial_errors(text), [])
         self.assertFalse(re.search(r'JSONL|ARM64|fingerprint|batch-\d|45.325|91 lotes', text))
-        self.assertEqual(len(re.findall('img.shields.io', text)), 3)
+        self.assertEqual(len(re.findall('img.shields.io', text)), 5)
         self.assertIn('apps/606230/header.jpg', text)
         self.assertIn('width="650"', text)
         self.assertNotIn('TODO', text)

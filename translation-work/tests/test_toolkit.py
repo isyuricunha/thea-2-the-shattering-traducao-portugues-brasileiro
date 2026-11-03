@@ -23,8 +23,8 @@ MODULE = 'Thea2_Data/StreamingAssets/Modules/Fixture.xml'
 
 def db(items):
     import html
-    return ('<DATABASE_UI_LOCALIZATION-NO_HSH><LOC_LIBRARY-UI>' + ''.join(
-        f'<Entry Key="{k}" Val="{html.escape(v, quote=True)}"/>' for k, v in items) + '</LOC_LIBRARY-UI></DATABASE_UI_LOCALIZATION-NO_HSH>').encode()
+    return ('<DATABASE_UI_LOCALIZATION-NO_HSH><LOC_LIBRARY-UI_EN Language="English">' + ''.join(
+        f'<Entry Key="{k}" Val="{html.escape(v, quote=True)}"/>' for k, v in items) + '</LOC_LIBRARY-UI_EN></DATABASE_UI_LOCALIZATION-NO_HSH>').encode()
 
 
 class ProjectTests(unittest.TestCase):
@@ -33,7 +33,8 @@ class ProjectTests(unittest.TestCase):
         self.root = Path(self.temp.name)
         self.p = t.Project(self.root)
         self.patcher = patch.object(t, 'PATHS', (DB,)); self.patcher.start()
-        for name in ('toolkit.py', 'native.py', 'catalog.json'):
+        for name in ('toolkit.py', 'native.py', 'catalog.json', 'mod-assets/description.txt',
+                     'mod-assets/image.png', 'mod-assets/PTBRFontFallback.cs', 'mod-assets/modid.txt'):
             dest = self.root / 'translation-work' / name
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_bytes((t.ROOT / 'translation-work' / name).read_bytes())
@@ -217,8 +218,15 @@ class NativeTests(unittest.TestCase):
         sources = t.read_sources(t.ROOT / 'EN')
         rows = t.source_records(sources)
         outputs = n.build_outputs(sources, {r['id']: r['EN'] for r in rows})
-        self.assertEqual(len(outputs), 49)
-        for name, data in sources.items(): self.assertEqual(outputs[n.MOD + Path(name).name], data)
+        # The mod bundle adds four tooling assets (info.txt, image.png, modid.txt,
+        # PTBRFontFallback.cs) on top of the source-derived files.
+        self.assertEqual(len(outputs), len(sources) + 4)
+        for name, data in sources.items():
+            expected = data
+            if name.endswith('DATABASE_UI_LOCALIZATION.xml'):
+                # The build swaps the player-name hook to the mod's own script.
+                expected = data.replace(b'{SCRIPT:UIS_GetCurentPlayerName}', b'{SCRIPT:PTBR_GetCurrentPlayerName}')
+            self.assertEqual(outputs[n.MOD + Path(name).name], expected)
 
     def test_xml_multiline_accent_and_logic_preserved(self):
         data = b'<MODULE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="Fixture" uniqueModuleID="9"><Adventure name="E" uniqueID="3"><nodes xsi:type="NodeAdventure" ID="2"><logic><Filter x="1"/></logic><outputs ownerID="2" targetID="4" name="First&#10;Second"/>Story {SCRIPT:id}</nodes></Adventure></MODULE>'
