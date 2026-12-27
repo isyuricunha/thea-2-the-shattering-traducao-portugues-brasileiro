@@ -36,7 +36,7 @@ class DocumentTests(unittest.TestCase):
         self.assertFalse(editorial_errors('Validação estrutural concluída.'))
 
     def test_legal_full_code_and_internal_docs(self):
-        license = (ROOT / 'LICENSE').read_text(encoding='utf8')
+        license = (ROOT / 'LICENSE-CONTENT').read_text(encoding='utf8')
         self.assertGreater(len(license), 20000)
         self.assertIn('Section 8', license)
         permission = (ROOT / 'GAME-DEVELOPER-PERMISSION.md').read_text(encoding='utf8')
@@ -46,7 +46,7 @@ class DocumentTests(unittest.TestCase):
         for path in (ROOT / 'translation-work').rglob('*.md'):
             if '.state' not in path.parts and 'reference' not in path.parts:
                 self.assertEqual(editorial_errors(path.read_text(encoding='utf8')), [], str(path))
-        for name in ('LICENSE', 'GAME-DEVELOPER-PERMISSION.md', 'CONTRIBUTING.md'):
+        for name in ('LICENSE-CONTENT', 'GAME-DEVELOPER-PERMISSION.md', 'CONTRIBUTING.md'):
             self.assertIn('./' + name, (ROOT / 'README.md').read_text(encoding='utf8'))
 
     def test_release_workflow_output_gate_and_token(self):

@@ -144,8 +144,10 @@ Projeto independente de tradução feito por fãs, sem vínculo oficial com o jo
 
 ### 📜 Licença
 
+**Código e ferramentas:** [GNU AGPL v3.0](LICENSE).
+
 O conteúdo original deste projeto, dentro dos direitos efetivamente detidos,
-segue a [CC BY-NC-SA 4.0](./LICENSE): dê créditos e indique alterações, use sem
+segue a [CC BY-NC-SA 4.0](./LICENSE-CONTENT): dê créditos e indique alterações, use sem
 finalidade comercial e compartilhe adaptações sob a mesma licença ou uma
 compatível autorizada. [Conheça a licença](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 

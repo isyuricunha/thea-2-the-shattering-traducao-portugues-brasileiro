@@ -111,7 +111,7 @@ def changelog(old, new, before, after, repository, sha):
     body += [f'- `{name}`' for name in changed]
     body += ['', 'Baixe **PTBR.zip** e siga as instruções do README. Validação estrutural concluída; testes em jogo são uma verificação separada.',
              '', f'[Instalação e créditos](https://github.com/{repository}/blob/{sha}/README.md) · '
-             f'[Licença](https://github.com/{repository}/blob/{sha}/LICENSE) · '
+             f'[Licença](https://github.com/{repository}/blob/{sha}/LICENSE-CONTENT) · '
              f'[Permissão de integração oficial](https://github.com/{repository}/blob/{sha}/GAME-DEVELOPER-PERMISSION.md)']
     return '\n'.join(body)
 
